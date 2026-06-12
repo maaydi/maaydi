@@ -8,14 +8,14 @@ I enjoy working across the full development lifecycle — from backend systems a
 
 # 💼 Professional Summary
 
-* 🔹 Full Stack Development with **Java / Spring Boot / React**
-* 🔹 Backend architecture and scalable microservices
-* 🔹 REST APIs, authentication, and security
-* 🔹 Frontend engineering with modern TypeScript, and Angular
-* 🔹 CI/CD pipelines and containerized deployments
-* 🔹 Semantic Web & Linked Data technologies
-* 🔹 AI, NLP, and data-oriented applications
-* 🔹 Agile/Scrum collaboration and software delivery
+* Full Stack Development with **Java / Spring Boot / React**
+* Backend architecture and scalable microservices
+* REST APIs, authentication, and security
+* Frontend engineering with modern TypeScript, and Angular
+* CI/CD pipelines and containerized deployments
+* Semantic Web & Linked Data technologies
+* AI, NLP, and data-oriented applications
+* Agile/Scrum collaboration and software delivery
 
 ---
 
@@ -34,10 +34,15 @@ I enjoy working across the full development lifecycle — from backend systems a
 # 🚀 What I Focus On
 
 ✔ Building scalable enterprise applications
+
 ✔ Writing clean and maintainable code
+
 ✔ Designing efficient backend architectures
+
 ✔ Developing responsive and modern UIs
+
 ✔ Automating deployments and workflows
+
 ✔ Continuous learning and technology exploration
 
 ---
