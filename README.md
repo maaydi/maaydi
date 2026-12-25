@@ -1,90 +1,102 @@
+# Hi, I'm Mohamed Ali AIDI 👋
 
-```text
-............................................................
-............................................................
-......................:*%%%@@@@@@@@%%%*:....................
-.................:=#@@@@#+:.....-*%@@@@@@@#=................    █   █  ███   ███  █   █ ████  ███  
-...............+%@@@@@+:..........::#@@@@@@@@%+.............    ██ ██░█ ░░█ █ ░░█  █ █ ░█░░░█  █░░  
-............:#%%@@@@%--+++*++++++=-::=@@@@@@@@@@*:..........    █░█ █░█████░█████░  █ ░ █░░░█░ █░░░
-...........%%%@@@@@%+*%%%%######%%%+-:=@@@@@@@@@@@*.........    █░░░█░█░░░█░█░░░█░░ █░ ░█░░ █░░█░░  
-.........=%%@@@@@@@%+%%%#########%%%+--%@@@@@@@@@@@@=.......    █░░ █░█░░░█░█░░░█░░ █░░ ████ ░███░  
-........+%@@@@@@@@@%*#**####****#%%%#=+@@@@@@@@@@@@@@#......    ░░  ░░░░  ░░░░  ░░  ░░  ░░░░ ░░░░ 
-.......#@@@@@@@@@@@@%#*=:-%#+::.==%%%=+@@@@@@@@@@@@@@@+.....    ░   ░ ░   ░ ░   ░   ░   ░░░░  ░░░
-......*%@@@@@@@@@@@=%%%#*%#%%+=+**#%%+%@@@@@@@@@@@@@@@@=....    ------------------------------
-.....-%%@@@@@@@@@@@%%%##%%%@@#*+*#%%%=**@@@@@@@@@@@@@@@@....    Name: Mohamed Ali AIDI
-.....+%%%%%@@@@@@@@@%%%#%%%%%*+**#%%%*#@@@@@@@@@@@@@@@@@#...    Role: Senior Full Stack Engineer
-....:#%%%%%@@@@@@@@@@%*##+==+*#*#%%%%@@@@@@@@@@@@@@@@@@@%...    Experience: 6+ years
-....:%%%%%%@@@@@@@@@@%#%#*++*#=+#%%@@@@@@@@@@@@@@@@@@@@@%...    Location: Tunisia 🇹🇳
-....:%%%%%%%%%@@@@@@@@#%#*-=+*=*%%%%@@@@@@@@@@@@@@@@@@%%%...    Backend: Java • Spring Boot • Python
-....:#%%%%%%%%%%@@@@@@@*=-::---+#%%%@@@@@@@@@%%%%%%%%%%%%...    Frontend: Angular • React
-.....+%%%%%%%%%%%@@@@@@@%%#++*=+*%%%#%@@%%%%%%%%%%%%%%%%*...    Database: PostgreSQL
-.....-#%%%%%%%%%%@@@@@@@%%#**+*+*%%##*+#%%%%%%%%%%%%%%%%....    Semantic Web: RDF • SPARQL • OWL
-......+%%%%%%%%%@@@@@@@%%%%%*#%*+##+=+%@@@%%%%%%%%%%%%%-....    AI: NLP • LLM Applications
-.......+%%%%%%%@@@@@@@@@#+%%%%#+===#%@%%%%%%@@%%%%%%%%+.....    DevOps: Docker • Linux • Kubernetes
-........=%%%%@@@@@@@@@@@@@%**%#@@@@@%%%%%%%%@%@%%%%%%+......    Editor: IntelliJ IDEA, VsCode
-.........-#%@%@@@@@@@@@@@@@@@@@@%%@%%%%%%%%%%%%%@@+.........    Shell: bash
-...........*@%@@@@@@@@@@@@@@@@@@@@%%%%%%@%%%%%%%%%-.**=.....    Status: Always Building 🚀
-.............*@@@@@@@@@@@@@@@@@@%%%%%@@@@%%%%%%%*...........    LinkedIn: linkedin.com/in/mohamed-ali-aidi
-...............=#@@@@@@@@@@@@@@@%%%@@@%@@%#%%#-.............    
-..................:%%@@@@@@@@@@@%%@@%@%@@%+:................
-......................:-=*@@@@@@@@@%*=-:....................
-............................................................
-```
+### Senior Full Stack Software Engineer | Java & Spring Boot | Angular & React | AI Engineering
 
+I'm a **Full Stack Software Engineer with 5+ years of professional experience**, specializing in Java/JEE, Spring Boot, and modern frontend ecosystems.
 
+I enjoy designing and building reliable software solutions across the entire development lifecycle — from backend architecture and API design to interactive frontend applications, data processing, and deployment.
 
-# 👋 Hi, I'm Mohamed Ali AIDI
-
-**Senior Full Stack Software Engineer** with **6+ years of professional experience**, including **4 years specializing in Java/JEE and React ecosystems**. Passionate about building scalable, high-performance applications with a strong focus on clean architecture, maintainability, and software quality.
-
-I enjoy working across the full development lifecycle — from backend systems and APIs to modern frontend interfaces, DevOps pipelines, and AI-powered solutions.
+I'm also interested in AI-powered applications, developer tooling, distributed systems, and exploring how emerging technologies can improve software engineering workflows.
 
 ---
 
-# 💼 Professional Summary
+## 🛠️ Technical Expertise
 
-* Full Stack Development with **Java / Spring Boot / React**
-* Backend architecture and scalable microservices
-* REST APIs, authentication, and security
-* Frontend engineering with modern TypeScript, and Angular
-* CI/CD pipelines and containerized deployments
-* Semantic Web & Linked Data technologies
-* AI, NLP, and data-oriented applications
-* Agile/Scrum collaboration and software delivery
-
----
-
-# 📊 Additional Expertise
-
-* ELK Stack (Elasticsearch, Logstash, Kibana)
-* API Design & Documentation
-* Performance Optimization
-* Testing & Quality Assurance
-* Agile / Scrum Methodologies
-* Technical Documentation
-* Collaboration Tools: MS Office, Google Docs
+| Category | Technologies |
+|---|---|
+| **Backend Engineering** | Java, Spring Boot, Quarkus, JEE, Python, FastAPI |
+| **Frontend Engineering** | Angular, React, Next.js, TypeScript, JavaScript |
+| **Mobile Development** | React Native, Expo |
+| **Databases & Search** | PostgreSQL, Oracle, Elasticsearch, Redis |
+| **AI & Data Engineering** | Machine Learning, TensorFlow, NLP, Spring Batch, ETL |
+| **AI Developer Tooling** | MCP, Ollama, AI Coding Agents |
+| **Semantic Web** | RDF, SPARQL, OWL, SHACL, Apache Jena |
+| **DevOps & Infrastructure** | Docker, Kubernetes, Linux, CI/CD |
+| **Engineering Practices** | Microservices, REST APIs, API Security, Testing, Agile/Scrum |
 
 ---
 
-# 🚀 What I Focus On
+## 🚀 Featured Projects
 
-✔ Building scalable enterprise applications
+### 🤖 [Remote Code Assistant](https://github.com/maaydi/remote-code-assistant)
 
-✔ Writing clean and maintainable code
+**A remote coding-agent orchestration tool with safe local Git integration.**
 
-✔ Designing efficient backend architectures
+Run a coding agent on a remote machine from your local terminal, review its changes, and bring them back into your local Git working tree.
 
-✔ Developing responsive and modern UIs
+**Key features**
+- Remote coding-agent execution through a client/server architecture.
+- Interactive terminal workflow for running jobs and monitoring their status.
+- Git-aware change inspection and snapshots.
+- Checksum-verified, conflict-aware, transactional change transfer.
+- Explicit control over importing changes — no automatic commits or pushes.
+- Authenticated communication between client and server.
 
-✔ Automating deployments and workflows
+**Technologies:** Python · FastAPI · Git · Docker · CLI
 
-✔ Continuous learning and technology exploration
+---
+
+### 🧠 [Local MCP Ollama](https://github.com/maaydi/local-mcp-ollama)
+
+**A secure Model Context Protocol service connecting AI-enabled IDEs to private Ollama GPU workers.**
+
+An MCP-based architecture that allows IDEs to delegate code-review tasks to locally hosted AI models running on private GPU machines.
+
+**Key features**
+- MCP stdio integration for MCP-compatible IDEs.
+- Shared dispatcher for coordinating multiple IDE sessions.
+- Asynchronous job submission, status tracking, and cancellation.
+- Secure communication with authenticated private GPU workers.
+- Local Ollama access restricted to loopback interfaces.
+- Configuration validation, bounded queues, and operational diagnostics.
+
+**Technologies:** TypeScript · Node.js · MCP · Ollama · Fastify · Zod
 
 ---
 
-# 📫 Connect With Me
+## 💼 Professional Background
 
-* GitHub: `https://github.com/maaydi`
-* LinkedIn: `https://www.linkedin.com/in/mohamed-ali-aidi/?locale=en`
+**Analyst – Senior Full Stack Engineer | [Yuma](https://www.weareyuma.com/en)**  
+2022 – Present
+
+Working on enterprise software solutions and data-driven applications, contributing to:
+
+- Backend architecture and API development.
+- Modern frontend application development.
+- Data modeling, integration, and processing.
+- Application deployment, maintenance, and technical improvements.
+- Collaboration throughout the software development lifecycle.
+
+My professional experience includes enterprise platforms, data-intensive systems, AI-powered applications, and mobile solutions.
 
 ---
+
+## 🎯 Current Interests
+
+- Building scalable microservice architectures with Spring Boot.
+- Exploring event-driven systems and asynchronous communication.
+- Developing AI-powered developer tools and agent integrations.
+- Integrating local LLMs into practical software engineering workflows.
+- Designing reliable data ingestion and analytics pipelines.
+- Improving application security, observability, and deployment automation.
+
+---
+
+## 📫 Let's Connect
+
+- **GitHub:** [github.com/maaydi](https://github.com/maaydi)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+
+---
+
+*Building reliable software, exploring intelligent systems, and continuously learning.*
